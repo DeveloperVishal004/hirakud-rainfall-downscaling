@@ -1,0 +1,15 @@
+# data and trained models are not shared here
+data/
+results/
+checkpoints/
+notebooks/outputs/
+*.npz
+*.npy
+*.pt
+*.grib
+*.nc
+*.parquet
+*.xlsx
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

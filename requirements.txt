@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+torch
+jupyter
+# only for preprocessing/
+cdsapi
+xarray
+cfgrib
